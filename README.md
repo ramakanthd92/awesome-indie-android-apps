@@ -14,6 +14,7 @@ Tldroid - Simplified man pages [(App)](https://play.google.com/store/apps/detail
 Custom Voice Commands [(App)](https://play.google.com/store/apps/details?id=com.treycent.wearapp)|Customized voice commands to talk to Alexa| 100K+ Downloads ||[Donald McSwain](https://www.linkedin.com/in/donmcswain/)||
 neutriNote [(App)](https://play.google.com/store/apps/details?id=com.appmindlab.nano)| Note pad with support for Math (LaTeX) or Rich markdown & Drawings|10K+ Downloads (2018)||||
 Orano [(App)](https://play.google.com/store/apps/details?id=com.oranoai.app) [(Website)](https://oranoai.com/)| AI app that turns saved Reels, videos, and links into projects with summaries, action plans, and learning roadmaps | ||2024|[Manu Parasuraman](https://github.com/manuvamp)||
+Ripple [(APK)](https://github.com/ripplefocus/ripplefocus.github.io/releases/latest) [(Website)](https://ripplefocus.github.io/en/)|Screen time blocker for parents and for adults who want to cut short videos. Parents get uninstall protection, a clock that ignores system time changes and a parent unlock code. You can block WeChat Channels and Moments while chats keep working, plus YouTube Shorts and Instagram Reels. Also available for iOS 16+. Fully offline, no ads|Early stage (2026)|Oct 2026|[ripplefocus](https://github.com/ripplefocus)||
 
 ### Personalization
 Application | Description | Downloads / Visits| Founded | Founders | Funding | Early Traction
@@ -111,6 +112,7 @@ Application | Description | Downloads / Visits| Founded | Founders | Funding | E
 ------------ | -------------| -------------| -------------| -------------| ------------| -------------
 Write Japanese: Kanji, Hiragana, and Katakana [(App)](https://play.google.com/store/apps/details?id=dmeeuwis.kanjimaster) | Teaches you Kana characters you don't know, reviews your drawing of characters you do know|50K+ Downloads (2018)| |[David Meeuwis](https://www.linkedin.com/in/david-meeuwis-9981726a/)| | 
  10,000 sentences [(App)](https://play.google.com/store/apps/details?id=info.puzz.a10000sentences)| Learn new words in your target languages sentence by sentence| 10K+ Downloads (2018)| |[Tomo Krajina](https://www.linkedin.com/in/tomokrajina/) [(Github](https://github.com/tkrajina) | | [r/showHN](https://news.ycombinator.com/submitted?id=puzz)
+JLPT Read [(App)](https://jlptread.com/android)| Japanese graded reader (JLPT N5–N1) with toggleable furigana, audio, kanji stroke order, and 6-language translations| |2026|York Guan|Bootstrapped| |
  
 ### Board 
 Application | Description | Downloads / Visits| Founded | Founders | Funding | Early Traction
