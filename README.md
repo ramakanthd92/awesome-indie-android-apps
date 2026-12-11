@@ -110,6 +110,7 @@ Application | Description | Downloads / Visits| Founded | Founders | Funding | E
 ------------ | -------------| -------------| -------------| -------------| ------------| -------------
 Write Japanese: Kanji, Hiragana, and Katakana [(App)](https://play.google.com/store/apps/details?id=dmeeuwis.kanjimaster) | Teaches you Kana characters you don't know, reviews your drawing of characters you do know|50K+ Downloads (2018)| |[David Meeuwis](https://www.linkedin.com/in/david-meeuwis-9981726a/)| | 
  10,000 sentences [(App)](https://play.google.com/store/apps/details?id=info.puzz.a10000sentences)| Learn new words in your target languages sentence by sentence| 10K+ Downloads (2018)| |[Tomo Krajina](https://www.linkedin.com/in/tomokrajina/) [(Github](https://github.com/tkrajina) | | [r/showHN](https://news.ycombinator.com/submitted?id=puzz)
+JLPT Read [(App)](https://jlptread.com/android)| Japanese graded reader (JLPT N5–N1) with toggleable furigana, audio, kanji stroke order, and 6-language translations| |2026|York Guan|Bootstrapped| |
  
 ### Board 
 Application | Description | Downloads / Visits| Founded | Founders | Funding | Early Traction
