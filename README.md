@@ -102,6 +102,7 @@ Application | Description | Downloads / Visits| Founded | Founders | Funding | E
 ------------ | -------------| -------------| -------------| -------------| ------------| -------------
 Furlenco [(App)](https://play.google.com/store/apps/details?id=com.furlenco.android)| India’s first furniture and appliance rental/subscription app |100K+ Downloads (2018)| |[Ajith Mohan Karimpana](https://www.linkedin.com/in/ajithkarimpana/)| [[r/showHN]](https://news.ycombinator.com/submitted?id=amolgupta) [[inc42]](https://inc42.com/startups/furlenco/)
 Day by Day • Habit Tracker [(App)](https://play.google.com/store/apps/details?id=com.leoncvlt.daybyday) |Beautiful, material-design polished "Don't Break Habit" app for building habits | 10K+ Downloads| | [Leonardo Cavaletti](http://leoncvlt.com/resume/) [(Projects)](http://leoncvlt.com/projects/) | | 
+Daywall [(App)](https://play.google.com/store/apps/details?id=uk.co.onibaku.daywall) [(Website)](https://apps.onibaku.co.uk/daywall/)|Turns a spare Android or Fire tablet into an always-on family wall calendar, one colour per person, with chores and meals. One-off Pro unlock, no subscription| |2026|[Onibaku](https://onibaku.co.uk/)|Bootstrapped|
 
 
 ### Finance 
