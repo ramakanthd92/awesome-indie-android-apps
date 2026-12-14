@@ -16,6 +16,7 @@ neutriNote [(App)](https://play.google.com/store/apps/details?id=com.appmindlab.
 Orano [(App)](https://play.google.com/store/apps/details?id=com.oranoai.app) [(Website)](https://oranoai.com/)| AI app that turns saved Reels, videos, and links into projects with summaries, action plans, and learning roadmaps | ||2024|[Manu Parasuraman](https://github.com/manuvamp)||
 Ripple [(APK)](https://github.com/ripplefocus/ripplefocus.github.io/releases/latest) [(Website)](https://ripplefocus.github.io/en/)|Screen time blocker for parents and for adults who want to cut short videos. Parents get uninstall protection, a clock that ignores system time changes and a parent unlock code. You can block WeChat Channels and Moments while chats keep working, plus YouTube Shorts and Instagram Reels. Also available for iOS 16+. Fully offline, no ads|Early stage (2026)|Oct 2026|[ripplefocus](https://github.com/ripplefocus)||
 NO SUS [(App)](https://play.google.com/store/apps/details?id=foo.nosus.app) [(Website)](https://nosus.foo/)|Send a note or up to 10 files (50 MB) as a one-time link or 6-digit code. The reader opens it once in any browser, no account needed, then the encrypted copy is deleted from the server. Free, no ads|10+ Downloads (Dec 2026)|Jun 2026|[Shubham Sahu](https://www.linkedin.com/in/shubhamsahu9372/)||
+Vibrations [(APK)](https://github.com/pwntechx/Vibrations/releases/latest) [(XDA)](https://xdaforums.com/t/app-8-0-free-vibrations-auto-clicker-that-taps-by-text-on-device-ocr-no-root-no-internet-permission.4811939/)|Auto clicker that taps buttons by position or by the words on screen, using on-device OCR. No root, no ads, no internet permission, works offline. Android 8.0+|Early stage (2026)|Dec 2026|[pwntechx](https://github.com/pwntechx)||
 
 ### Personalization
 Application | Description | Downloads / Visits| Founded | Founders | Funding | Early Traction
@@ -56,6 +57,7 @@ Application | Description | Downloads / Visits| Founded | Founders | Funding | E
 ------------ | -------------| -------------| -------------| -------------| ------------| -------------
 Beelinguapp [(App)](https://play.google.com/store/apps/details?id=com.david.android.languageswitch)| Learn Languages with Audio Books | 500K+ Downloads (2018)||[David Montiel](https://angel.co/david-montiel)||[[KS]](https://www.kickstarter.com/projects/340177192/beelinguapp-read-and-listen-two-languages-in-paral)|
 Guggy GIF Keyboard [(App)](https://play.google.com/store/apps/details?id=com.guggy.funapp&hl=en)|Keyboard to instantly share funny GIFs in all your favorite messengers |50K+ Downloads (2018)| | [r/showHN](https://news.ycombinator.com/submitted?id=HumorCity)
+yoio [(APK)](https://github.com/bitchballout/yoio-bot/releases) [(Website)](https://yoio.is-a.software)|Brazilian open-source (MIT) rule-based chatbot for Android with no AI: rules, Markov replies, conversation memory and internal search, in Portuguese|Early stage (2026)|2026||Bootstrapped|
 
 ### Music & Audio
 Application | Description | Downloads / Visits| Founded | Founders | Funding | Early Traction
