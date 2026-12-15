@@ -112,6 +112,7 @@ Daywall [(App)](https://play.google.com/store/apps/details?id=uk.co.onibaku.dayw
 Application | Description | Downloads / Visits| Founded | Founders | Funding | Early Traction
 ------------ | -------------| -------------| -------------| -------------| ------------| -------------
 Valuta+ (Currency Converter) [(App)](https://play.google.com/store/apps/details?id=com.danielnoehr.valuta)| Super simple & free currency converter| 100K+ Downloads (2018)| |[Daniel Nohr](https://www.linkedin.com/in/danielnoehr/?locale=da_DK)||
+Tucope [(App)](https://play.google.com/store/apps/details?id=com.roundbytes.tucope)| Personal and shared money app: log expenses by typing a sentence, split bills with friends, track who owes whom, budgets. [Website](https://www.tucope.com)| | 2026| Jeriel ([Round Bytes](https://www.roundbytes.com))| Bootstrapped|
 
 ### Education
 Application | Description | Downloads / Visits| Founded | Founders | Funding | Early Traction
