@@ -111,6 +111,7 @@ Daywall [(App)](https://play.google.com/store/apps/details?id=uk.co.onibaku.dayw
 ### Finance 
 Application | Description | Downloads / Visits| Founded | Founders | Funding | Early Traction
 ------------ | -------------| -------------| -------------| -------------| ------------| -------------
+PriceInfo Wallet [(App)](https://play.google.com/store/apps/details?id=eu.priceinfo.mobile) [(Website)](https://priceinfo.eu/wallet) | Scan receipts, find purchases by item or shop, and track spending by currency. Also stores loyalty cards. Free, no account required. | 5+ Downloads (Dec 2026) | | | | |
 Valuta+ (Currency Converter) [(App)](https://play.google.com/store/apps/details?id=com.danielnoehr.valuta)| Super simple & free currency converter| 100K+ Downloads (2018)| |[Daniel Nohr](https://www.linkedin.com/in/danielnoehr/?locale=da_DK)||
 
 ### Education
