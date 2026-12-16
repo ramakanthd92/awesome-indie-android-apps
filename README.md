@@ -28,6 +28,7 @@ HPSTR Wallpapers [(App)](https://play.google.com/store/apps/details?id=com.hpstr
 DmonD Icon Pack [(App)](https://play.google.com/store/apps/details?id=com.futureblink.dmond) | Clean and beautiful take on your daily android Icons|50K+ Downloads (2018)| | ||
 Call Log Analytics [(App)](https://play.google.com/store/apps/details?id=com.qohlo.ca)|Simple, clutter-free, and easy-to-use call log stats|100K+ Downloads||||[r/showHN](https://news.ycombinator.com/submitted?id=chloeyoung)
 Ap15 Launcher [(App)](https://play.google.com/store/apps/details?id=com.aurhe.ap15)|Home screen with App open count based word cloud|500K+ Downloads| | | [r/showHN](https://news.ycombinator.com/submitted?id=apseren)
+Mohnish Island [(APK)](https://github.com/mohnish-ydv/mohnish-island/releases/latest) [(Website)](https://mohnish-ydv.github.io/mohnish-island/)| Free, open source (MIT) Dynamic Island-style live-activity pill for music, charging, calls, navigation and notifications. No ads, tracking or internet permission|Early stage (2026)|Dec 2026|[Mohnish](https://github.com/mohnish-ydv)||
 
 
 ### Weather
