@@ -18,6 +18,8 @@ Ripple [(APK)](https://github.com/ripplefocus/ripplefocus.github.io/releases/lat
 NO SUS [(App)](https://play.google.com/store/apps/details?id=foo.nosus.app) [(Website)](https://nosus.foo/)|Send a note or up to 10 files (50 MB) as a one-time link or 6-digit code. The reader opens it once in any browser, no account needed, then the encrypted copy is deleted from the server. Free, no ads|10+ Downloads (Dec 2026)|Jun 2026|[Shubham Sahu](https://www.linkedin.com/in/shubhamsahu9372/)||
 Vibrations [(APK)](https://github.com/pwntechx/Vibrations/releases/latest) [(XDA)](https://xdaforums.com/t/app-8-0-free-vibrations-auto-clicker-that-taps-by-text-on-device-ocr-no-root-no-internet-permission.4811939/)|Auto clicker that taps buttons by position or by the words on screen, using on-device OCR. No root, no ads, no internet permission, works offline. Android 8.0+|Early stage (2026)|Dec 2026|[pwntechx](https://github.com/pwntechx)||
 
+Lille [(APK)](https://bitcoin-or-nothing.pages.dev/invite) [(Website)](https://github.com/Townsvilledh/free-agent)|Free, open-source (MIT) autonomous AI agent for Android: persistent chats, tasks in a visible browser panel, encrypted backup to your own Google Drive, and a companion wallet with hard caps (USD 5 per transaction, USD 20 per day). No subscription, no API key to buy|Early stage (2026)|2026|[Townsvilledh](https://github.com/Townsvilledh)||
+
 ### Personalization
 Application | Description | Downloads / Visits| Founded | Founders | Funding | Early Traction
 ------------ | -------------| -------------| -------------| -------------| ------------| -------------
