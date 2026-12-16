@@ -116,6 +116,7 @@ Days Until [(App)](https://play.google.com/store/apps/details?id=com.andrii.coun
 Application | Description | Downloads / Visits| Founded | Founders | Funding | Early Traction
 ------------ | -------------| -------------| -------------| -------------| ------------| -------------
 Valuta+ (Currency Converter) [(App)](https://play.google.com/store/apps/details?id=com.danielnoehr.valuta)| Super simple & free currency converter| 100K+ Downloads (2018)| |[Daniel Nohr](https://www.linkedin.com/in/danielnoehr/?locale=da_DK)||
+MarketPlays: Thematic Stocks [(App)](https://play.google.com/store/apps/details?id=com.marketplays) [(Website)](https://marketplays.com/)| Turns investing themes like AI or clean energy into a diversified portfolio that you trade yourself on your own broker (9 supported, including Robinhood and Webull). Nothing trades automatically, and the app never holds your money. Free tier with 2 themes. Also on iOS|Early stage|2019|[Efe Burak](https://marketplays.com/press)|Bootstrapped|
 
 ### Education
 Application | Description | Downloads / Visits| Founded | Founders | Funding | Early Traction
