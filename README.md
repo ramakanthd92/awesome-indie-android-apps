@@ -21,6 +21,8 @@ Vibrations [(APK)](https://github.com/pwntechx/Vibrations/releases/latest) [(XDA
 BaseHour [(App)](https://play.google.com/store/apps/details?id=com.ianskaitis.pylon) [(Website)](https://basehour.com/)|Time tracker for anyone who tracks time or works by the hour. Free for unlimited users, with a timer, timesheet and reports. The Android app keeps tracking offline and syncs later. Also on web, Windows and Linux|Early stage (2026)||[Ignas Anskaitis](https://github.com/IgnasAns)||
 Focus Sprint: ADHD Focus Timer [(App)](https://play.google.com/store/apps/details?id=com.andrii.focus_sprint) [(Website)](https://zhukovskyi.space/apps/focus-sprint/)|Focus timer for people who struggle to start: 5-minute sprints, a body-doubling buddy and a soft app shield. Free plan, no account, no ads; also on iPhone|100+ Downloads|2026|[Andrii Zhukovskyi](https://zhukovskyi.space/)|Bootstrapped|
 
+Lille [(APK)](https://bitcoin-or-nothing.pages.dev/invite) [(Website)](https://github.com/Townsvilledh/free-agent)|Free, open-source (MIT) autonomous AI agent for Android: persistent chats, tasks in a visible browser panel, encrypted backup to your own Google Drive, and a companion wallet with hard caps (USD 5 per transaction, USD 20 per day). No subscription, no API key to buy|Early stage (2026)|2026|[Townsvilledh](https://github.com/Townsvilledh)||
+
 ### Personalization
 Application | Description | Downloads / Visits| Founded | Founders | Funding | Early Traction
 ------------ | -------------| -------------| -------------| -------------| ------------| -------------
