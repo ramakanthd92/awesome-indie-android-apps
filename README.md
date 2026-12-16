@@ -18,6 +18,8 @@ Ripple [(APK)](https://github.com/ripplefocus/ripplefocus.github.io/releases/lat
 NO SUS [(App)](https://play.google.com/store/apps/details?id=foo.nosus.app) [(Website)](https://nosus.foo/)|Send a note or up to 10 files (50 MB) as a one-time link or 6-digit code. The reader opens it once in any browser, no account needed, then the encrypted copy is deleted from the server. Free, no ads|10+ Downloads (Dec 2026)|Jun 2026|[Shubham Sahu](https://www.linkedin.com/in/shubhamsahu9372/)||
 Vibrations [(APK)](https://github.com/pwntechx/Vibrations/releases/latest) [(XDA)](https://xdaforums.com/t/app-8-0-free-vibrations-auto-clicker-that-taps-by-text-on-device-ocr-no-root-no-internet-permission.4811939/)|Auto clicker that taps buttons by position or by the words on screen, using on-device OCR. No root, no ads, no internet permission, works offline. Android 8.0+|Early stage (2026)|Dec 2026|[pwntechx](https://github.com/pwntechx)||
 12happy [(App)](https://play.google.com/store/apps/details?id=com.twhpy.app) [(Website)](https://www.12hpy.com/)|Uptime monitoring for websites, APIs and servers, with push alerts and status pages. Free plan: 50 monitors checked every 5 minutes| |2026| | |
+BaseHour [(App)](https://play.google.com/store/apps/details?id=com.ianskaitis.pylon) [(Website)](https://basehour.com/)|Time tracker for anyone who tracks time or works by the hour. Free for unlimited users, with a timer, timesheet and reports. The Android app keeps tracking offline and syncs later. Also on web, Windows and Linux|Early stage (2026)||[Ignas Anskaitis](https://github.com/IgnasAns)||
+Focus Sprint: ADHD Focus Timer [(App)](https://play.google.com/store/apps/details?id=com.andrii.focus_sprint) [(Website)](https://zhukovskyi.space/apps/focus-sprint/)|Focus timer for people who struggle to start: 5-minute sprints, a body-doubling buddy and a soft app shield. Free plan, no account, no ads; also on iPhone|100+ Downloads|2026|[Andrii Zhukovskyi](https://zhukovskyi.space/)|Bootstrapped|
 
 ### Personalization
 Application | Description | Downloads / Visits| Founded | Founders | Funding | Early Traction
@@ -68,6 +70,7 @@ Voice Recorder [(App)](https://play.google.com/store/apps/details?id=com.triveou
 909 [(App)](https://play.google.com/store/apps/details?id=com.gk.sequencer) |Drum Sequencer(modern interface) for sequence composition|100K+ Downloads(2018)||||
 Keyrain [(App)](https://play.google.com/store/apps/details?id=uk.co.onibaku.keyrain) [(Website)](https://keyrain.app/)|Falling-note piano practice for your own MIDI files and a MIDI keyboard, with wait mode, hands separate and loops. Free to try, then a one-off unlock| |2026|[Onibaku](https://onibaku.co.uk/)|Bootstrapped|
 Tabfall [(App)](https://play.google.com/store/apps/details?id=uk.co.onibaku.tabfall) [(Website)](https://tabfall.app/)|Falling guitar tab you play on a real guitar, heard through the phone's mic with no cable. Import your own tab files; free to try, then a one-off unlock| |2026|[Onibaku](https://onibaku.co.uk/)|Bootstrapped|
+ZeroLog Native Music Player [(APK)](https://github.com/ZerologCH/native-music-player/releases) [(Website)](https://zerolog.ch/music-player/)|Open-source (MIT) music player for Android 16 and desktop supporting Spotify Web API/Connect, YouTube Music playlists, local audio libraries, live radio, and a 10-band EQ|Early stage (2026)|2026|[ZeroLog](https://zerolog.ch/)|Bootstrapped|
 
 
 ### Travel 
@@ -107,12 +110,14 @@ Application | Description | Downloads / Visits| Founded | Founders | Funding | E
 Furlenco [(App)](https://play.google.com/store/apps/details?id=com.furlenco.android)| India’s first furniture and appliance rental/subscription app |100K+ Downloads (2018)| |[Ajith Mohan Karimpana](https://www.linkedin.com/in/ajithkarimpana/)| [[r/showHN]](https://news.ycombinator.com/submitted?id=amolgupta) [[inc42]](https://inc42.com/startups/furlenco/)
 Day by Day • Habit Tracker [(App)](https://play.google.com/store/apps/details?id=com.leoncvlt.daybyday) |Beautiful, material-design polished "Don't Break Habit" app for building habits | 10K+ Downloads| | [Leonardo Cavaletti](http://leoncvlt.com/resume/) [(Projects)](http://leoncvlt.com/projects/) | | 
 Daywall [(App)](https://play.google.com/store/apps/details?id=uk.co.onibaku.daywall) [(Website)](https://apps.onibaku.co.uk/daywall/)|Turns a spare Android or Fire tablet into an always-on family wall calendar, one colour per person, with chores and meals. One-off Pro unlock, no subscription| |2026|[Onibaku](https://onibaku.co.uk/)|Bootstrapped|
+Days Until [(App)](https://play.google.com/store/apps/details?id=com.andrii.countdown) [(Website)](https://zhukovskyi.space/apps/days-until/)|Home screen countdown widgets for Christmas, trips and birthdays. No ads, no account, works offline; free with optional Pro|100+ Downloads|2026|[Andrii Zhukovskyi](https://zhukovskyi.space/)|Bootstrapped|
 
 
 ### Finance 
 Application | Description | Downloads / Visits| Founded | Founders | Funding | Early Traction
 ------------ | -------------| -------------| -------------| -------------| ------------| -------------
 Valuta+ (Currency Converter) [(App)](https://play.google.com/store/apps/details?id=com.danielnoehr.valuta)| Super simple & free currency converter| 100K+ Downloads (2018)| |[Daniel Nohr](https://www.linkedin.com/in/danielnoehr/?locale=da_DK)||
+MarketPlays: Thematic Stocks [(App)](https://play.google.com/store/apps/details?id=com.marketplays) [(Website)](https://marketplays.com/)| Turns investing themes like AI or clean energy into a diversified portfolio that you trade yourself on your own broker (9 supported, including Robinhood and Webull). Nothing trades automatically, and the app never holds your money. Free tier with 2 themes. Also on iOS|Early stage|2019|[Efe Burak](https://marketplays.com/press)|Bootstrapped|
 
 ### Education
 Application | Description | Downloads / Visits| Founded | Founders | Funding | Early Traction
@@ -120,6 +125,7 @@ Application | Description | Downloads / Visits| Founded | Founders | Funding | E
 Write Japanese: Kanji, Hiragana, and Katakana [(App)](https://play.google.com/store/apps/details?id=dmeeuwis.kanjimaster) | Teaches you Kana characters you don't know, reviews your drawing of characters you do know|50K+ Downloads (2018)| |[David Meeuwis](https://www.linkedin.com/in/david-meeuwis-9981726a/)| | 
  10,000 sentences [(App)](https://play.google.com/store/apps/details?id=info.puzz.a10000sentences)| Learn new words in your target languages sentence by sentence| 10K+ Downloads (2018)| |[Tomo Krajina](https://www.linkedin.com/in/tomokrajina/) [(Github](https://github.com/tkrajina) | | [r/showHN](https://news.ycombinator.com/submitted?id=puzz)
 JLPT Read [(App)](https://jlptread.com/android)| Japanese graded reader (JLPT N5–N1) with toggleable furigana, audio, kanji stroke order, and 6-language translations| |2026|York Guan|Bootstrapped| |
+LiD Test: Leben in Deutschland [(App)](https://play.google.com/store/apps/details?id=com.andrii.lidtest) [(Website)](https://zhukovskyi.space/apps/lid-test/)|Practice for the German citizenship test: the official question catalogue with translations and explanations, exam simulation and mistake review. No ads, works offline|10+ Downloads|2026|[Andrii Zhukovskyi](https://zhukovskyi.space/)|Bootstrapped|
  
 ### Board 
 Application | Description | Downloads / Visits| Founded | Founders | Funding | Early Traction
@@ -136,6 +142,7 @@ JBlueCut - Screen filter [(App)](https://play.google.com/store/apps/details?id=c
 Application | Description | Downloads / Visits| Founded | Founders | Funding | Early Traction
 ------------ | -------------| -------------| -------------| -------------| ------------| -------------
 Invoice with ProBooks [(App)](https://play.google.com/store/apps/details?id=com.twansoftware.invoicemakerpro&hl=en) | Realtime Invoicing | 100K+ Downloads (2018)| | | | [r/showHN](https://news.ycombinator.com/submitted?id=chuinard) 
+Electrician Calculator NEC IEC [(App)](https://play.google.com/store/apps/details?id=com.andrii.electriccalc) [(Website)](https://zhukovskyi.space/apps/electrician-calc/)|Wire and breaker size, voltage drop and conduit fill from NEC and IEC tables, for electricians on the job. Works offline, no account, no ads|50+ Downloads|2026|[Andrii Zhukovskyi](https://zhukovskyi.space/)|Bootstrapped|
 
 ### Cross-platform Ideas & Inspiration 
  - [r/showHN - DropBox early Traction thread](https://news.ycombinator.com/item?id=8863)
