@@ -105,6 +105,7 @@ Materialistic - Hacker News [(App)](https://play.google.com/store/apps/details?i
 Application | Description | Downloads / Visits| Founded | Founders | Funding | Early Traction
 ------------ | -------------| -------------| -------------| -------------| ------------| -------------
 Turkey Torrent Video Player [(App)](https://play.google.com/store/apps/details?id=rocks.turkeytorrent.player)|Plays video torrents instantly on phone| 100K+ Downloads (2018)| | | |
+VelaTV [(App)](https://play.google.com/store/apps/details?id=com.velatv.app) [(Website)](https://velatv.org)|Lightweight native video player for Android TV, Google TV and Android phones for personal files from local storage, SMB/NAS, WebDAV, Google Drive and Telegram cloud, with capped self-clearing cache and Auto Frame Rate. 30-day free trial (no credit card), paid subscription after|Early stage (2026)|2026|[VelaTV Team](https://velatv.org)||[XDA](https://xdaforums.com/t/app-android-tv-velatv-remote-friendly-player-for-your-own-telegram-drive-smb-files.4808017/)
  
  
 ### LifeStyle
