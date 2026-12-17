@@ -105,6 +105,7 @@ Materialistic - Hacker News [(App)](https://play.google.com/store/apps/details?i
 Application | Description | Downloads / Visits| Founded | Founders | Funding | Early Traction
 ------------ | -------------| -------------| -------------| -------------| ------------| -------------
 Turkey Torrent Video Player [(App)](https://play.google.com/store/apps/details?id=rocks.turkeytorrent.player)|Plays video torrents instantly on phone| 100K+ Downloads (2018)| | | |
+Pultonaut [(APK)](https://pultonaut.app/download/pultonaut.apk) [(Website)](https://pultonaut.app)|Free TV-style player for open live TV channels from the iptv-org catalogue: Android, Android TV and web, 12 interface languages|Early stage (2026)|2026| | |
  
  
 ### LifeStyle
