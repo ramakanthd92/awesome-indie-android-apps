@@ -1,6 +1,7 @@
 ## awesome-indie-android-apps      [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 ### Productivity & Tools
+Pingfold [(App)](https://play.google.com/store/apps/details?id=com.skookumstudios.pingfold) | Android notification manager with free accountless per-app Immediate, Digest and Block modes, searchable notification history, Focus and Exceptions; optional PRO features | 100+ installs (Play Store public band, Dec 2026) | 2026 | [Mahad Ansar](https://github.com/mahadansar) | |
  Application | Description | Downloads / Visits| Founded | Founders | Funding | Early Traction
 ------------ | -------------| -------------| -------------| -------------| ------------| -------------
 Termux [(App)](https://play.google.com/store/apps/details?id=com.termux) [(Website)](https://termux.com/)|Linux terminal emulator for Android| 1M+ Downloads (2018)||[Fredrik Fornwall](https://www.appbrain.com/dev/Fredrik+Fornwall/)||
