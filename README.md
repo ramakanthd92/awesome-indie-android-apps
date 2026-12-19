@@ -109,6 +109,7 @@ Application | Description | Downloads / Visits| Founded | Founders | Funding | E
 Turkey Torrent Video Player [(App)](https://play.google.com/store/apps/details?id=rocks.turkeytorrent.player)|Plays video torrents instantly on phone| 100K+ Downloads (2018)| | | |
 VelaTV [(App)](https://play.google.com/store/apps/details?id=com.velatv.app) [(Website)](https://velatv.org)|Lightweight native video player for Android TV, Google TV and Android phones for personal files from local storage, SMB/NAS, WebDAV, Google Drive and Telegram cloud, with capped self-clearing cache and Auto Frame Rate. 30-day free trial (no credit card), paid subscription after|Early stage (2026)|2026|[VelaTV Team](https://velatv.org)||[XDA](https://xdaforums.com/t/app-android-tv-velatv-remote-friendly-player-for-your-own-telegram-drive-smb-files.4808017/)
 Pultonaut [(APK)](https://pultonaut.app/download/pultonaut.apk) [(Website)](https://pultonaut.app)|Free TV-style player for open live TV channels from the iptv-org catalogue: Android, Android TV and web, 12 interface languages|Early stage (2026)|2026| | |
+Wavvy TV Plus [(App)](https://play.google.com/store/apps/details?id=com.wavvy.tvplus) [(Website)](https://tvplus.rizeteknoloji.com.tr)|IPTV player for your own M3U or Xtream Codes playlist on Android TV, Google TV, phones and tablets, with playlists, favorites and watch history synced between devices. Player only, no channels included.|50K+ Downloads (2026)|2026| | |
  
  
 ### LifeStyle
