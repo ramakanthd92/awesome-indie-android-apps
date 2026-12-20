@@ -66,6 +66,7 @@ Application | Description | Downloads / Visits| Founded | Founders | Funding | E
 Beelinguapp [(App)](https://play.google.com/store/apps/details?id=com.david.android.languageswitch)| Learn Languages with Audio Books | 500K+ Downloads (2018)||[David Montiel](https://angel.co/david-montiel)||[[KS]](https://www.kickstarter.com/projects/340177192/beelinguapp-read-and-listen-two-languages-in-paral)|
 Guggy GIF Keyboard [(App)](https://play.google.com/store/apps/details?id=com.guggy.funapp&hl=en)|Keyboard to instantly share funny GIFs in all your favorite messengers |50K+ Downloads (2018)| | [r/showHN](https://news.ycombinator.com/submitted?id=HumorCity)
 yoio [(APK)](https://github.com/bitchballout/yoio-bot/releases) [(Website)](https://yoio.is-a.bot)|Brazilian open-source (MIT) rule-based chatbot for Android with no AI: rules, Markov replies, conversation memory and internal search, in Portuguese|Early stage (2026)|2026||Bootstrapped|
+Pulsgram [(App)](https://play.google.com/store/apps/details?id=com.andiamo.lovele) [(Website)](https://pulsgram.com/)|Private messenger for friends: chats, groups and voice/video calls end-to-end encrypted with MLS (RFC 9420), a feed only your friends see, and points you can redeem for gift cards. Free, with ads and in-app purchases. Also on iPhone, Windows, Mac and web|10K+ Downloads (Dec 2026)|2026|||
 
 ### Music & Audio
 Application | Description | Downloads / Visits| Founded | Founders | Funding | Early Traction
