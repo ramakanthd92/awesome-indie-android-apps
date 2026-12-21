@@ -35,6 +35,7 @@ DmonD Icon Pack [(App)](https://play.google.com/store/apps/details?id=com.future
 Call Log Analytics [(App)](https://play.google.com/store/apps/details?id=com.qohlo.ca)|Simple, clutter-free, and easy-to-use call log stats|100K+ Downloads||||[r/showHN](https://news.ycombinator.com/submitted?id=chloeyoung)
 Ap15 Launcher [(App)](https://play.google.com/store/apps/details?id=com.aurhe.ap15)|Home screen with App open count based word cloud|500K+ Downloads| | | [r/showHN](https://news.ycombinator.com/submitted?id=apseren)
 Mohnish Island [(APK)](https://github.com/mohnish-ydv/mohnish-island/releases/latest) [(Website)](https://mohnish-ydv.github.io/mohnish-island/)| Free, open source (MIT) Dynamic Island-style live-activity pill for music, charging, calls, navigation and notifications. No ads, tracking or internet permission|Early stage (2026)|Dec 2026|[Mohnish](https://github.com/mohnish-ydv)||
+Orbita Launcher [(APK)](https://github.com/1Antonio1l/Orbita-Launcher/releases/latest) [(Screenshots)](https://github.com/1Antonio1l/Orbita-Launcher)| Free Android TV and Google TV launcher with remote navigation, music controls and three themes | | | [1Antonio1l](https://github.com/1Antonio1l) | |
 
 
 ### Weather
