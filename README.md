@@ -57,8 +57,7 @@ Cambler [(App)](https://play.google.com/store/apps/details?id=com.trappist.cambl
 Joey for Reddit [(App)](https://play.google.com/store/apps/details?id=o.o.joey)| 3rd party text to speech client for Reddit| 10K downloads (2018)||||[r/tech](https://www.reddit.com/r/IAmA/comments/5tffqi/i_have_made_joey_for_reddit_android_app_that_lets/)
 Freelapp [App](https://play.google.com/store/apps/details?id=com.faztudo)|Find Freelance Jobs on Real Time Maps|10K+ Downloads (2018)|April 28, 2017|[Patrick Steiger](https://www.linkedin.com/in/patrick-steiger-24844221/)| |
 Hot Apps Nearby[(App)](https://play.google.com/store/apps/details?id=nearby.apps.hot.popular.com.hotappsnearby)|Discover popular apps and games in your nearby location|10K+ Downloads (2018)||[Patrick Steiger](https://www.linkedin.com/in/patrick-steiger-24844221/)| |
-
-
+Lokha Hub [(App)](https://play.google.com/store/apps/details?id=com.lokhahub.app) [(Website)](https://lokhahub.com)|Free social network built around real goals, hubs and missions| |January 2025|[Shiju John]| |
 
 ### Communication 
 Application | Description | Downloads / Visits| Founded | Founders | Funding | Early Traction
@@ -66,6 +65,7 @@ Application | Description | Downloads / Visits| Founded | Founders | Funding | E
 Beelinguapp [(App)](https://play.google.com/store/apps/details?id=com.david.android.languageswitch)| Learn Languages with Audio Books | 500K+ Downloads (2018)||[David Montiel](https://angel.co/david-montiel)||[[KS]](https://www.kickstarter.com/projects/340177192/beelinguapp-read-and-listen-two-languages-in-paral)|
 Guggy GIF Keyboard [(App)](https://play.google.com/store/apps/details?id=com.guggy.funapp&hl=en)|Keyboard to instantly share funny GIFs in all your favorite messengers |50K+ Downloads (2018)| | [r/showHN](https://news.ycombinator.com/submitted?id=HumorCity)
 yoio [(APK)](https://github.com/bitchballout/yoio-bot/releases) [(Website)](https://yoio.is-a.bot)|Brazilian open-source (MIT) rule-based chatbot for Android with no AI: rules, Markov replies, conversation memory and internal search, in Portuguese|Early stage (2026)|2026||Bootstrapped|
+Lokha Connect [(App)](https://play.google.com/store/apps/details?id=com.lokhaconnect.app) [(Website)](https://lokhaconnect.com)|Free chat app with email sign-up, group chats, stories and live calls; no phone number needed| |January 2025|[Shiju John]| |
 
 ### Music & Audio
 Application | Description | Downloads / Visits| Founded | Founders | Funding | Early Traction
