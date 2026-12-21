@@ -127,6 +127,7 @@ PriceInfo Wallet [(App)](https://play.google.com/store/apps/details?id=eu.pricei
 Valuta+ (Currency Converter) [(App)](https://play.google.com/store/apps/details?id=com.danielnoehr.valuta)| Super simple & free currency converter| 100K+ Downloads (2018)| |[Daniel Nohr](https://www.linkedin.com/in/danielnoehr/?locale=da_DK)||
 Tucope [(App)](https://play.google.com/store/apps/details?id=com.roundbytes.tucope)| Personal and shared money app: log expenses by typing a sentence, split bills with friends, track who owes whom, budgets. [Website](https://www.tucope.com)| | 2026| Jeriel ([Round Bytes](https://www.roundbytes.com))| Bootstrapped|
 MarketPlays: Thematic Stocks [(App)](https://play.google.com/store/apps/details?id=com.marketplays) [(Website)](https://marketplays.com/)| Turns investing themes like AI or clean energy into a diversified portfolio that you trade yourself on your own broker (9 supported, including Robinhood and Webull). Nothing trades automatically, and the app never holds your money. Free tier with 2 themes. Also on iOS|Early stage|2019|[Efe Burak](https://marketplays.com/press)|Bootstrapped|
+Debt Payoff Planner & Tracker [(App)](https://play.google.com/store/apps/details?id=com.play3rs.debtpayoff&hl=en) | Debt-free date from your balances, snowball vs avalanche side by side, extra-payment effect, and a monthly balance ledger. Offline, no account, no bank connection. | | 2026 | | | 
 
 ### Education
 Application | Description | Downloads / Visits| Founded | Founders | Funding | Early Traction
