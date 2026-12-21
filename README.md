@@ -151,6 +151,7 @@ JBlueCut - Screen filter [(App)](https://play.google.com/store/apps/details?id=c
 Application | Description | Downloads / Visits| Founded | Founders | Funding | Early Traction
 ------------ | -------------| -------------| -------------| -------------| ------------| -------------
 Invoice with ProBooks [(App)](https://play.google.com/store/apps/details?id=com.twansoftware.invoicemakerpro&hl=en) | Realtime Invoicing | 100K+ Downloads (2018)| | | | [r/showHN](https://news.ycombinator.com/submitted?id=chuinard) 
+Contract Maker [(App)](https://play.google.com/store/apps/details?id=com.play3rs.contractmaker&hl=en) | Contract templates (freelance, service, rental, NDA) with guided fields, on-screen signature and PDF export. Works offline | | 2026 | | |
 Electrician Calculator NEC IEC [(App)](https://play.google.com/store/apps/details?id=com.andrii.electriccalc) [(Website)](https://zhukovskyi.space/apps/electrician-calc/)|Wire and breaker size, voltage drop and conduit fill from NEC and IEC tables, for electricians on the job. Works offline, no account, no ads|50+ Downloads|2026|[Andrii Zhukovskyi](https://zhukovskyi.space/)|Bootstrapped|
 
 ### Cross-platform Ideas & Inspiration 
