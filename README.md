@@ -152,6 +152,7 @@ Application | Description | Downloads / Visits| Founded | Founders | Funding | E
 ------------ | -------------| -------------| -------------| -------------| ------------| -------------
 Invoice with ProBooks [(App)](https://play.google.com/store/apps/details?id=com.twansoftware.invoicemakerpro&hl=en) | Realtime Invoicing | 100K+ Downloads (2018)| | | | [r/showHN](https://news.ycombinator.com/submitted?id=chuinard) 
 Electrician Calculator NEC IEC [(App)](https://play.google.com/store/apps/details?id=com.andrii.electriccalc) [(Website)](https://zhukovskyi.space/apps/electrician-calc/)|Wire and breaker size, voltage drop and conduit fill from NEC and IEC tables, for electricians on the job. Works offline, no account, no ads|50+ Downloads|2026|[Andrii Zhukovskyi](https://zhukovskyi.space/)|Bootstrapped|
+Margin & Markup Calculator [(App)](https://play.google.com/store/apps/details?id=com.play3rs.margincalc) | Margin, markup and selling price from cost, with marketplace fee presets (Etsy, eBay, Amazon), discount impact and a saved product list, for small sellers. | | 2026 | | | 
 
 ### Cross-platform Ideas & Inspiration 
  - [r/showHN - DropBox early Traction thread](https://news.ycombinator.com/item?id=8863)
