@@ -75,6 +75,7 @@ Voice Recorder [(App)](https://play.google.com/store/apps/details?id=com.triveou
 909 [(App)](https://play.google.com/store/apps/details?id=com.gk.sequencer) |Drum Sequencer(modern interface) for sequence composition|100K+ Downloads(2018)||||
 Keyrain [(App)](https://play.google.com/store/apps/details?id=uk.co.onibaku.keyrain) [(Website)](https://keyrain.app/)|Falling-note piano practice for your own MIDI files and a MIDI keyboard, with wait mode, hands separate and loops. Free to try, then a one-off unlock| |2026|[Onibaku](https://onibaku.co.uk/)|Bootstrapped|
 Tabfall [(App)](https://play.google.com/store/apps/details?id=uk.co.onibaku.tabfall) [(Website)](https://tabfall.app/)|Falling guitar tab you play on a real guitar, heard through the phone's mic with no cable. Import your own tab files; free to try, then a one-off unlock| |2026|[Onibaku](https://onibaku.co.uk/)|Bootstrapped|
+Ukulele Tuner [(App)](https://play.google.com/store/apps/details?id=com.play3rs.ukuleletuner&hl=en) | Chromatic ukulele tuner that listens through the phone microphone. Works offline | | 2026 | | |
 ZeroLog Native Music Player [(APK)](https://github.com/ZerologCH/native-music-player/releases) [(Website)](https://zerolog.ch/music-player/)|Open-source (MIT) music player for Android 16 and desktop supporting Spotify Web API/Connect, YouTube Music playlists, local audio libraries, live radio, and a 10-band EQ|Early stage (2026)|2026|[ZeroLog](https://zerolog.ch/)|Bootstrapped|
 
 
