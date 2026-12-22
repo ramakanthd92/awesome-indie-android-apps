@@ -146,6 +146,7 @@ Application | Description | Downloads / Visits| Founded | Founders | Funding | E
 ------------ | -------------| -------------| -------------| -------------| ------------| -------------
 Heart Rate Monitor [(App)](https://play.google.com/store/apps/details?id=com.supersimpleapps.heart_rate_monitor_newui) |Heart rate recongnition by using the camera of your phone | 1M+ Downloads (2018)|||| [r/showHN](https://news.ycombinator.com/submitted?id=desmondyip1978)
 JBlueCut - Screen filter [(App)](https://play.google.com/store/apps/details?id=com.jintin.jbluecut.free)|Blue light screen filter - eye protection App|100K+ Downloads| |[Jintin Apps](https://www.facebook.com/JintinApps)| | [r/showHN](https://news.ycombinator.com/submitted?id=Jintin)
+Terhon Zen [(APK)](https://github.com/farulev/terhon-zen/releases/latest) [(Website)](https://terhon.com)|Minimalist offline Vipassana & science-backed meditation app for Android with on-device AI guide, real-time synthesized soundscapes (native cello & binaural audio), no ads, no account required|Early stage (2026)|2026|[Rodion Farulev](https://github.com/farulev)|Bootstrapped|
 
 ### Business
 Application | Description | Downloads / Visits| Founded | Founders | Funding | Early Traction
