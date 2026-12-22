@@ -146,6 +146,7 @@ Application | Description | Downloads / Visits| Founded | Founders | Funding | E
 ------------ | -------------| -------------| -------------| -------------| ------------| -------------
 Heart Rate Monitor [(App)](https://play.google.com/store/apps/details?id=com.supersimpleapps.heart_rate_monitor_newui) |Heart rate recongnition by using the camera of your phone | 1M+ Downloads (2018)|||| [r/showHN](https://news.ycombinator.com/submitted?id=desmondyip1978)
 JBlueCut - Screen filter [(App)](https://play.google.com/store/apps/details?id=com.jintin.jbluecut.free)|Blue light screen filter - eye protection App|100K+ Downloads| |[Jintin Apps](https://www.facebook.com/JintinApps)| | [r/showHN](https://news.ycombinator.com/submitted?id=Jintin)
+Fasting Timer: 16:8 OMAD [(App)](https://play.google.com/store/apps/details?id=com.play3rs.fasting) |Intermittent fasting timer with 16:8, 18:6 and OMAD plans, streaks and weight log. Works offline| | | | | 
 
 ### Business
 Application | Description | Downloads / Visits| Founded | Founders | Funding | Early Traction
