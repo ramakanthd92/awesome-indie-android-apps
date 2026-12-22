@@ -135,6 +135,7 @@ Write Japanese: Kanji, Hiragana, and Katakana [(App)](https://play.google.com/st
  10,000 sentences [(App)](https://play.google.com/store/apps/details?id=info.puzz.a10000sentences)| Learn new words in your target languages sentence by sentence| 10K+ Downloads (2018)| |[Tomo Krajina](https://www.linkedin.com/in/tomokrajina/) [(Github](https://github.com/tkrajina) | | [r/showHN](https://news.ycombinator.com/submitted?id=puzz)
 JLPT Read [(App)](https://jlptread.com/android)| Japanese graded reader (JLPT N5–N1) with toggleable furigana, audio, kanji stroke order, and 6-language translations| |2026|York Guan|Bootstrapped| |
 LiD Test: Leben in Deutschland [(App)](https://play.google.com/store/apps/details?id=com.andrii.lidtest) [(Website)](https://zhukovskyi.space/apps/lid-test/)|Practice for the German citizenship test: the official question catalogue with translations and explanations, exam simulation and mistake review. No ads, works offline|10+ Downloads|2026|[Andrii Zhukovskyi](https://zhukovskyi.space/)|Bootstrapped|
+Mind Speed: Reaction Time Test [(App)](https://play.google.com/store/apps/details?id=com.play3rs.mindspeed)|Offline reaction time test with replayed false starts, plus chimp memory and Stroop brain games| |2026|z-ax|Bootstrapped| |
  
 ### Board 
 Application | Description | Downloads / Visits| Founded | Founders | Funding | Early Traction
