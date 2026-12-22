@@ -3,6 +3,7 @@
 ### Productivity & Tools
  Application | Description | Downloads / Visits| Founded | Founders | Funding | Early Traction
 ------------ | -------------| -------------| -------------| -------------| ------------| -------------
+WiFi QR [(App)](https://play.google.com/store/apps/details?id=com.play3rs.wifiqr)|Create a Wi-Fi QR code and share it as a PNG image| | | | |
 Termux [(App)](https://play.google.com/store/apps/details?id=com.termux) [(Website)](https://termux.com/)|Linux terminal emulator for Android| 1M+ Downloads (2018)||[Fredrik Fornwall](https://www.appbrain.com/dev/Fredrik+Fornwall/)||
 InstaBridge [(App)](https://play.google.com/store/apps/details?id=com.instabridge.android) [(Website)](https://instabridge.com/en/)|Free WiFi Passwords and Hotspots across world|10M+ Downloads (2018) |Sep 1, 2012|[Niklas Agevik](https://www.linkedin.com/in/nikage/) [Erik Tigerholm](https://www.linkedin.com/in/erik-tigerholm-2a2a44/) [Alfred Beckman](https://www.linkedin.com/in/salmiak/)|$5M|
 GlassWire [(App)](https://play.google.com/store/apps/details?id=com.glasswire.android) [(Website)](https://www.glasswire.com/)| Network Data Usage Monitoring & Security App|100K+ Downloads (2018)|Aug 21, 2014|[Jon Hundley](https://twitter.com/hundley) [(HN profile)](https://news.ycombinator.com/submitted?id=greenwalls)||[r/showHN](https://news.ycombinator.com/item?id=8226455)
