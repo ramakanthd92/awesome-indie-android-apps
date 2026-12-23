@@ -118,6 +118,7 @@ Furlenco [(App)](https://play.google.com/store/apps/details?id=com.furlenco.andr
 Day by Day • Habit Tracker [(App)](https://play.google.com/store/apps/details?id=com.leoncvlt.daybyday) |Beautiful, material-design polished "Don't Break Habit" app for building habits | 10K+ Downloads| | [Leonardo Cavaletti](http://leoncvlt.com/resume/) [(Projects)](http://leoncvlt.com/projects/) | | 
 Daywall [(App)](https://play.google.com/store/apps/details?id=uk.co.onibaku.daywall) [(Website)](https://apps.onibaku.co.uk/daywall/)|Turns a spare Android or Fire tablet into an always-on family wall calendar, one colour per person, with chores and meals. One-off Pro unlock, no subscription| |2026|[Onibaku](https://onibaku.co.uk/)|Bootstrapped|
 Days Until [(App)](https://play.google.com/store/apps/details?id=com.andrii.countdown) [(Website)](https://zhukovskyi.space/apps/days-until/)|Home screen countdown widgets for Christmas, trips and birthdays. No ads, no account, works offline; free with optional Pro|100+ Downloads|2026|[Andrii Zhukovskyi](https://zhukovskyi.space/)|Bootstrapped|
+Grocery List: By Aisle [(App)](https://play.google.com/store/apps/details?id=com.play3rs.grocerylist)|Offline shopping list that sorts each item into its store aisle as you type, with quantities and notes. No account; free with optional Pro| |2026| | |
 
 
 ### Finance 
