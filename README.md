@@ -95,6 +95,7 @@ Enemy Waters [(App)](https://play.google.com/store/apps/details?id=teapotgames.c
 BuildMyVocab [(App)](https://play.google.com/store/apps/details?id=com.buildmyvocab.greenglishgame) [(Website)](https://buildmyvocab.com)| Psych inspired GRE preparation game| 100K+ Downloads (2018)| | || [r/showHN](https://news.ycombinator.com/from?site=buildmyvocab.in)
 Dragon Slayer [(App)](https://play.google.com/store/apps/details?id=com.thoughtshastra.dragonslayer)|Action 3D first person game|10K+ Downloads (2018)| | [Bharat Parikh](https://www.quora.com/profile/Bharat-Parikh)| |
 Curated [(App)](https://play.google.com/store/apps/details?id=com.curated.android)| Collection of Best Android games|10K+ Downloads (2018) | |
+Cribbage Table [(App)](https://play.google.com/store/apps/details?id=com.streamentry.cribbagetable) [(Website)](https://runlumi.app/games/cribbage-table/)|Free, offline six-card cribbage game against a patient computer with line-by-line hand counting, hints, no ads, no timer, and no account. Part of Streamentry Puzzles (also on iOS)|Early stage (2026)|2026|Cloudjet Solutions Pte. Ltd.|Bootstrapped|
 
 
 ### News & Magazines
