@@ -23,6 +23,7 @@ BaseHour [(App)](https://play.google.com/store/apps/details?id=com.ianskaitis.py
 Focus Sprint: ADHD Focus Timer [(App)](https://play.google.com/store/apps/details?id=com.andrii.focus_sprint) [(Website)](https://zhukovskyi.space/apps/focus-sprint/)|Focus timer for people who struggle to start: 5-minute sprints, a body-doubling buddy and a soft app shield. Free plan, no account, no ads; also on iPhone|100+ Downloads|2026|[Andrii Zhukovskyi](https://zhukovskyi.space/)|Bootstrapped|
 HARD [(App)](https://play.google.com/store/apps/details?id=fyi.hard.android) [(Website)](https://hard.fyi)|Blocks phishing and lookalike sites, pauses risky payments, and checks scam texts and calls, for the whole family. Free, with paid family plans. Also on iPhone, Mac and Chrome|Early stage (2026)|2026| | |
 Lille [(APK)](https://bitcoin-or-nothing.pages.dev/invite) [(Website)](https://github.com/Townsvilledh/free-agent)|Free, open-source (MIT) autonomous AI agent for Android: persistent chats, tasks in a visible browser panel, encrypted backup to your own Google Drive, and a companion wallet with hard caps (USD 5 per transaction, USD 20 per day). No subscription, no API key to buy|Early stage (2026)|2026|[Townsvilledh](https://github.com/Townsvilledh)||
+Password Generator [(App)](https://play.google.com/store/apps/details?id=com.play3rs.passwordgen)|Android generator for random passwords, passphrases and PINs, with a history of what you generated| | | | |
 
 ### Personalization
 Application | Description | Downloads / Visits| Founded | Founders | Funding | Early Traction
