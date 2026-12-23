@@ -49,6 +49,7 @@ Polarr Photo Editor [(App)](https://play.google.com/store/apps/details?id=photo.
 Sunlocator lite [(App)](https://play.google.com/store/apps/details?id=com.genewarrior.sunlocator.lite)|Predicts the sun and moon position and path at a specific location|100K+ Downloads (2018)|Sep 2016|||[r/showHN](https://news.ycombinator.com/submitted?id=folli) [reddit](https://www.reddit.com/r/Android/comments/53cjbk/dev_sun_locator_ar_predict_the_suns_location/)
  Camarada [(App)](https://play.google.com/store/apps/details?id=com.aimfire.camarada) [(Website)](https://camarada.co/)| 3D Camera, VR Camera by linking near by smartphones to form camera-arrays|10K+ Downloads| | [Clement Ren](https://www.linkedin.com/in/clement-ren-154b66b/) | |[KickStarter](https://www.kickstarter.com/projects/1535896761/camarada-the-first-true-3d-camera-app/description) [r/showHN](https://news.ycombinator.com/submitted?id=aimfire)
 Cambler [(App)](https://play.google.com/store/apps/details?id=com.trappist.cambler) [(Website)](https://cambler.app/)|Camera app with 39 classic bodies from 1972 to 2018 (CCD digicam, instant film, flip phone, MiniDV), 5 prime lenses (21-90mm), Zero-Sharpen optical rendering, waveform scopes, and 100% on-device processing.|Early stage (2026)|2026|[Trappist](https://trappist.app/)|Bootstrapped|
+Logo Maker: Create Your Logo [(App)](https://play.google.com/store/apps/details?id=com.play3rs.logomaker)|Offline logo designer with templates, fonts, shapes and PNG export|
  
 
 ### Social Networks
