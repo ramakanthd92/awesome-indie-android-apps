@@ -95,6 +95,7 @@ Enemy Waters [(App)](https://play.google.com/store/apps/details?id=teapotgames.c
 BuildMyVocab [(App)](https://play.google.com/store/apps/details?id=com.buildmyvocab.greenglishgame) [(Website)](https://buildmyvocab.com)| Psych inspired GRE preparation game| 100K+ Downloads (2018)| | || [r/showHN](https://news.ycombinator.com/from?site=buildmyvocab.in)
 Dragon Slayer [(App)](https://play.google.com/store/apps/details?id=com.thoughtshastra.dragonslayer)|Action 3D first person game|10K+ Downloads (2018)| | [Bharat Parikh](https://www.quora.com/profile/Bharat-Parikh)| |
 Curated [(App)](https://play.google.com/store/apps/details?id=com.curated.android)| Collection of Best Android games|10K+ Downloads (2018) | |
+Darts Checkout Trainer: Scorer [(App)](https://play.google.com/store/apps/details?id=com.play3rs.dartscorer)| Offline darts scorer for 501 and Cricket with a 170 to 2 checkout chart and checkout practice | 50+ Downloads (2026) | | | |
 
 
 ### News & Magazines
