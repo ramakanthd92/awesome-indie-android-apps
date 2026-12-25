@@ -101,6 +101,7 @@ Curated [(App)](https://play.google.com/store/apps/details?id=com.curated.androi
 Application | Description | Downloads / Visits| Founded | Founders | Funding | Early Traction
 ------------ | -------------| -------------| -------------| -------------| ------------| -------------
 Materialistic - Hacker News [(App)](https://play.google.com/store/apps/details?id=io.github.hidroh.materialistic)|Open-source Hacker News client with optimized speed & network usage| 50K+ Downloads (2018)| |[Ha Duy Trung](https://github.com/hidroh) [(Blog)](http://www.hidroh.com/)| | 
+AutoWebtoon [(App)](https://play.google.com/store/apps/details?id=com.autowebtoon.app) [(Website)](https://autowebtoon.com/index-en.html?ref=ghindie)|Auto scroll for webtoons and manhwa. Stops on each panel, waits longer when there is more text, then opens the next episode. Regular steady auto scroll is included. Also a Chrome extension and an iPhone Safari extension. First 5 episodes free, then a one-time purchase|Early stage (2026)|2026|[AutoWebtoon](https://github.com/lovesjy201201)||
   
   
 ### Video Players & Editors
