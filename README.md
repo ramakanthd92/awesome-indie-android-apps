@@ -35,6 +35,7 @@ DmonD Icon Pack [(App)](https://play.google.com/store/apps/details?id=com.future
 Call Log Analytics [(App)](https://play.google.com/store/apps/details?id=com.qohlo.ca)|Simple, clutter-free, and easy-to-use call log stats|100K+ Downloads||||[r/showHN](https://news.ycombinator.com/submitted?id=chloeyoung)
 Ap15 Launcher [(App)](https://play.google.com/store/apps/details?id=com.aurhe.ap15)|Home screen with App open count based word cloud|500K+ Downloads| | | [r/showHN](https://news.ycombinator.com/submitted?id=apseren)
 Mohnish Island [(APK)](https://github.com/mohnish-ydv/mohnish-island/releases/latest) [(Website)](https://mohnish-ydv.github.io/mohnish-island/)| Free, open source (MIT) Dynamic Island-style live-activity pill for music, charging, calls, navigation and notifications. No ads, tracking or internet permission|Early stage (2026)|Dec 2026|[Mohnish](https://github.com/mohnish-ydv)||
+Recall: Minimal Launcher [(App)](https://play.google.com/store/apps/details?id=dev.recall.launcher) [(Website)](https://launcher.charsi.cc/)|Ad-free home screen with pinned favorites. Slide along the alphabet to open an app or swipe up to search.|||||
 
 
 ### Weather
