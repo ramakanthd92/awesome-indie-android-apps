@@ -35,6 +35,7 @@ DmonD Icon Pack [(App)](https://play.google.com/store/apps/details?id=com.future
 Call Log Analytics [(App)](https://play.google.com/store/apps/details?id=com.qohlo.ca)|Simple, clutter-free, and easy-to-use call log stats|100K+ Downloads||||[r/showHN](https://news.ycombinator.com/submitted?id=chloeyoung)
 Ap15 Launcher [(App)](https://play.google.com/store/apps/details?id=com.aurhe.ap15)|Home screen with App open count based word cloud|500K+ Downloads| | | [r/showHN](https://news.ycombinator.com/submitted?id=apseren)
 Mohnish Island [(APK)](https://github.com/mohnish-ydv/mohnish-island/releases/latest) [(Website)](https://mohnish-ydv.github.io/mohnish-island/)| Free, open source (MIT) Dynamic Island-style live-activity pill for music, charging, calls, navigation and notifications. No ads, tracking or internet permission|Early stage (2026)|Dec 2026|[Mohnish](https://github.com/mohnish-ydv)||
+ReClaim: Focus & Screen Time [(App)](https://play.google.com/store/apps/details?id=com.reclaim.launcher) [(Website)](https://www.tryreclaim.io/)|Free minimalist launcher with a text-only home screen showing a clock and chosen apps, plus intention reminders, app blocking, daily and weekly limits, and hidden apps. No ads, no account|100+ Downloads|Oct 2026|||
 
 
 ### Weather
