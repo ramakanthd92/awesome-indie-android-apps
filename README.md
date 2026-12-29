@@ -95,6 +95,7 @@ Enemy Waters [(App)](https://play.google.com/store/apps/details?id=teapotgames.c
 BuildMyVocab [(App)](https://play.google.com/store/apps/details?id=com.buildmyvocab.greenglishgame) [(Website)](https://buildmyvocab.com)| Psych inspired GRE preparation game| 100K+ Downloads (2018)| | || [r/showHN](https://news.ycombinator.com/from?site=buildmyvocab.in)
 Dragon Slayer [(App)](https://play.google.com/store/apps/details?id=com.thoughtshastra.dragonslayer)|Action 3D first person game|10K+ Downloads (2018)| | [Bharat Parikh](https://www.quora.com/profile/Bharat-Parikh)| |
 Curated [(App)](https://play.google.com/store/apps/details?id=com.curated.android)| Collection of Best Android games|10K+ Downloads (2018) | |
+Driver Driver [(APK)](https://github.com/chosen-man/driver-driver/releases/latest) [(GitHub)](https://github.com/chosen-man/driver-driver)|Track Turnip GPU driver releases for Android emulators and save per-game notes on working builds.|1,300+ stable APK downloads on GitHub (Dec 2026)|Aug 2026|Chosen Man Studio||
 
 
 ### News & Magazines
