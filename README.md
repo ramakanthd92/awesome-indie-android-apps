@@ -23,6 +23,8 @@ BaseHour [(App)](https://play.google.com/store/apps/details?id=com.ianskaitis.py
 Focus Sprint: ADHD Focus Timer [(App)](https://play.google.com/store/apps/details?id=com.andrii.focus_sprint) [(Website)](https://zhukovskyi.space/apps/focus-sprint/)|Focus timer for people who struggle to start: 5-minute sprints, a body-doubling buddy and a soft app shield. Free plan, no account, no ads; also on iPhone|100+ Downloads|2026|[Andrii Zhukovskyi](https://zhukovskyi.space/)|Bootstrapped|
 HARD [(App)](https://play.google.com/store/apps/details?id=fyi.hard.android) [(Website)](https://hard.fyi)|Blocks phishing and lookalike sites, pauses risky payments, and checks scam texts and calls, for the whole family. Free, with paid family plans. Also on iPhone, Mac and Chrome|Early stage (2026)|2026| | |
 Lille [(APK)](https://bitcoin-or-nothing.pages.dev/invite) [(Website)](https://github.com/Townsvilledh/free-agent)|Free, open-source (MIT) autonomous AI agent for Android: persistent chats, tasks in a visible browser panel, encrypted backup to your own Google Drive, and a companion wallet with hard caps (USD 5 per transaction, USD 20 per day). No subscription, no API key to buy|Early stage (2026)|2026|[Townsvilledh](https://github.com/Townsvilledh)||
+Zipcrate [(App)](https://play.google.com/store/apps/details?id=uk.co.onibaku.zipcrate) [(Website)](https://apps.onibaku.co.uk/zipcrate/)|Opens ZIP, RAR and 7z files, with passwords and split parts. Free with no ads, one-off Pro unlock| |2026|[Onibaku](https://onibaku.co.uk/)|Bootstrapped|
+Tachy [(App)](https://play.google.com/store/apps/details?id=uk.co.onibaku.tachy) [(Website)](https://apps.onibaku.co.uk/tachy/)|Internet speed meter in the status bar, plus Wi-Fi and mobile data used today and over the last 7 days. Free with no ads, one-off Pro unlock| |2026|[Onibaku](https://onibaku.co.uk/)|Bootstrapped|
 
 ### Personalization
 Application | Description | Downloads / Visits| Founded | Founders | Funding | Early Traction
@@ -76,6 +78,7 @@ Voice Recorder [(App)](https://play.google.com/store/apps/details?id=com.triveou
 Keyrain [(App)](https://play.google.com/store/apps/details?id=uk.co.onibaku.keyrain) [(Website)](https://keyrain.app/)|Falling-note piano practice for your own MIDI files and a MIDI keyboard, with wait mode, hands separate and loops. Free to try, then a one-off unlock| |2026|[Onibaku](https://onibaku.co.uk/)|Bootstrapped|
 Tabfall [(App)](https://play.google.com/store/apps/details?id=uk.co.onibaku.tabfall) [(Website)](https://tabfall.app/)|Falling guitar tab you play on a real guitar, heard through the phone's mic with no cable. Import your own tab files; free to try, then a one-off unlock| |2026|[Onibaku](https://onibaku.co.uk/)|Bootstrapped|
 ZeroLog Native Music Player [(APK)](https://github.com/ZerologCH/native-music-player/releases) [(Website)](https://zerolog.ch/music-player/)|Open-source (MIT) music player for Android 16 and desktop supporting Spotify Web API/Connect, YouTube Music playlists, local audio libraries, live radio, and a 10-band EQ|Early stage (2026)|2026|[ZeroLog](https://zerolog.ch/)|Bootstrapped|
+Pegbox [(App)](https://play.google.com/store/apps/details?id=uk.co.onibaku.pegbox) [(Website)](https://apps.onibaku.co.uk/pegbox/)|Tuner for guitar, bass, ukulele, violin and more. Every instrument is free with no ads, one-off Pro unlock for custom tunings and a metronome| |2026|[Onibaku](https://onibaku.co.uk/)|Bootstrapped|
 
 
 ### Travel 
@@ -146,6 +149,7 @@ Application | Description | Downloads / Visits| Founded | Founders | Funding | E
 ------------ | -------------| -------------| -------------| -------------| ------------| -------------
 Heart Rate Monitor [(App)](https://play.google.com/store/apps/details?id=com.supersimpleapps.heart_rate_monitor_newui) |Heart rate recongnition by using the camera of your phone | 1M+ Downloads (2018)|||| [r/showHN](https://news.ycombinator.com/submitted?id=desmondyip1978)
 JBlueCut - Screen filter [(App)](https://play.google.com/store/apps/details?id=com.jintin.jbluecut.free)|Blue light screen filter - eye protection App|100K+ Downloads| |[Jintin Apps](https://www.facebook.com/JintinApps)| | [r/showHN](https://news.ycombinator.com/submitted?id=Jintin)
+Roundbell [(App)](https://play.google.com/store/apps/details?id=uk.co.onibaku.roundbell) [(Website)](https://apps.onibaku.co.uk/roundbell/)|Tabata and interval timer with a Wear OS watch app. A voice calls each round and music dips under it. Free with no ads, one-off Pro unlock| |2026|[Onibaku](https://onibaku.co.uk/)|Bootstrapped|
 
 ### Business
 Application | Description | Downloads / Visits| Founded | Founders | Funding | Early Traction
