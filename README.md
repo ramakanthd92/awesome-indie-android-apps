@@ -95,6 +95,7 @@ Enemy Waters [(App)](https://play.google.com/store/apps/details?id=teapotgames.c
 BuildMyVocab [(App)](https://play.google.com/store/apps/details?id=com.buildmyvocab.greenglishgame) [(Website)](https://buildmyvocab.com)| Psych inspired GRE preparation game| 100K+ Downloads (2018)| | || [r/showHN](https://news.ycombinator.com/from?site=buildmyvocab.in)
 Dragon Slayer [(App)](https://play.google.com/store/apps/details?id=com.thoughtshastra.dragonslayer)|Action 3D first person game|10K+ Downloads (2018)| | [Bharat Parikh](https://www.quora.com/profile/Bharat-Parikh)| |
 Curated [(App)](https://play.google.com/store/apps/details?id=com.curated.android)| Collection of Best Android games|10K+ Downloads (2018) | |
+Audara [(App)](https://play.google.com/store/apps/details?id=com.bumustudios.audara&referrer=utm_source%3Dgithub_indie) [(Website)](https://bumustudios.github.io/audara/)|Audio ball game for blind, low-vision and sighted players: the ball's lane, speed and timing are in the sound. TalkBack support, spoken menus, works offline. Free, no ads| |2026|[BumuStudios](https://bumustudios.github.io/)|Bootstrapped|
 
 
 ### News & Magazines
