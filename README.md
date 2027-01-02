@@ -23,6 +23,9 @@ BaseHour [(App)](https://play.google.com/store/apps/details?id=com.ianskaitis.py
 Focus Sprint: ADHD Focus Timer [(App)](https://play.google.com/store/apps/details?id=com.andrii.focus_sprint) [(Website)](https://zhukovskyi.space/apps/focus-sprint/)|Focus timer for people who struggle to start: 5-minute sprints, a body-doubling buddy and a soft app shield. Free plan, no account, no ads; also on iPhone|100+ Downloads|2026|[Andrii Zhukovskyi](https://zhukovskyi.space/)|Bootstrapped|
 HARD [(App)](https://play.google.com/store/apps/details?id=fyi.hard.android) [(Website)](https://hard.fyi)|Blocks phishing and lookalike sites, pauses risky payments, and checks scam texts and calls, for the whole family. Free, with paid family plans. Also on iPhone, Mac and Chrome|Early stage (2026)|2026| | |
 Lille [(APK)](https://bitcoin-or-nothing.pages.dev/invite) [(Website)](https://github.com/Townsvilledh/free-agent)|Free, open-source (MIT) autonomous AI agent for Android: persistent chats, tasks in a visible browser panel, encrypted backup to your own Google Drive, and a companion wallet with hard caps (USD 5 per transaction, USD 20 per day). No subscription, no API key to buy|Early stage (2026)|2026|[Townsvilledh](https://github.com/Townsvilledh)||
+TV Time Lock [(App)](https://play.google.com/store/apps/details?id=net.revoba.tvlock)|Parental control that runs on Android TV and Google TV: daily time limit, quiet hours and a parent PIN. No account, no ads; one-time purchase adds app blocking and a weekend limit|1K+ Downloads||[Revoba](https://revoba.net)||
+Remote Zero [(App)](https://play.google.com/store/apps/details?id=net.revoba.tvremote)|Phone remote for Android TV and Google TV over home Wi-Fi, with a touchpad and keyboard. No ads, no subscription; one-time Pro purchase for more than one TV|100+ Downloads||[Revoba](https://revoba.net)||
+Resin Calculator [(App)](https://play.google.com/store/apps/details?id=net.revoba.resincalc)|Works out how much epoxy, silicone, plaster or acrylic resin to mix, split into Part A and Part B. Works offline, no ads, no account; one-time purchase for custom ratios and unlimited projects|50+ Downloads||[Revoba](https://revoba.net)||
 
 ### Personalization
 Application | Description | Downloads / Visits| Founded | Founders | Funding | Early Traction
@@ -95,6 +98,7 @@ Enemy Waters [(App)](https://play.google.com/store/apps/details?id=teapotgames.c
 BuildMyVocab [(App)](https://play.google.com/store/apps/details?id=com.buildmyvocab.greenglishgame) [(Website)](https://buildmyvocab.com)| Psych inspired GRE preparation game| 100K+ Downloads (2018)| | || [r/showHN](https://news.ycombinator.com/from?site=buildmyvocab.in)
 Dragon Slayer [(App)](https://play.google.com/store/apps/details?id=com.thoughtshastra.dragonslayer)|Action 3D first person game|10K+ Downloads (2018)| | [Bharat Parikh](https://www.quora.com/profile/Bharat-Parikh)| |
 Curated [(App)](https://play.google.com/store/apps/details?id=com.curated.android)| Collection of Best Android games|10K+ Downloads (2018) | |
+My Retro Archive [(App)](https://play.google.com/store/apps/details?id=com.revoba.myretroarchive) [(Website)](https://r36sgamelist.com)|Offline compatibility guide for R36S-family retro handhelds: 32,000+ titles on 44 systems, rated by how well they run. Contains no games or ROMs. Free with a small banner ad; one-time Pro purchase removes it|1K+ Downloads||[Revoba](https://revoba.net)||
 
 
 ### News & Magazines
@@ -109,6 +113,7 @@ Application | Description | Downloads / Visits| Founded | Founders | Funding | E
 Turkey Torrent Video Player [(App)](https://play.google.com/store/apps/details?id=rocks.turkeytorrent.player)|Plays video torrents instantly on phone| 100K+ Downloads (2018)| | | |
 VelaTV [(App)](https://play.google.com/store/apps/details?id=com.velatv.app) [(Website)](https://velatv.org)|Lightweight native video player for Android TV, Google TV and Android phones for personal files from local storage, SMB/NAS, WebDAV, Google Drive and Telegram cloud, with capped self-clearing cache and Auto Frame Rate. 30-day free trial (no credit card), paid subscription after|Early stage (2026)|2026|[VelaTV Team](https://velatv.org)||[XDA](https://xdaforums.com/t/app-android-tv-velatv-remote-friendly-player-for-your-own-telegram-drive-smb-files.4808017/)
 Pultonaut [(APK)](https://pultonaut.app/download/pultonaut.apk) [(Website)](https://pultonaut.app)|Free TV-style player for open live TV channels from the iptv-org catalogue: Android, Android TV and web, 12 interface languages|Early stage (2026)|2026| | |
+PlugPlay [(App)](https://play.google.com/store/apps/details?id=net.revoba.plugplay)|Android TV player for your own video files from USB drives and SMB/NAS folders, with external subtitles and resume. No ads, no account. Paid, one-time|10+ Downloads||[Revoba](https://revoba.net)||
  
  
 ### LifeStyle
@@ -118,6 +123,7 @@ Furlenco [(App)](https://play.google.com/store/apps/details?id=com.furlenco.andr
 Day by Day • Habit Tracker [(App)](https://play.google.com/store/apps/details?id=com.leoncvlt.daybyday) |Beautiful, material-design polished "Don't Break Habit" app for building habits | 10K+ Downloads| | [Leonardo Cavaletti](http://leoncvlt.com/resume/) [(Projects)](http://leoncvlt.com/projects/) | | 
 Daywall [(App)](https://play.google.com/store/apps/details?id=uk.co.onibaku.daywall) [(Website)](https://apps.onibaku.co.uk/daywall/)|Turns a spare Android or Fire tablet into an always-on family wall calendar, one colour per person, with chores and meals. One-off Pro unlock, no subscription| |2026|[Onibaku](https://onibaku.co.uk/)|Bootstrapped|
 Days Until [(App)](https://play.google.com/store/apps/details?id=com.andrii.countdown) [(Website)](https://zhukovskyi.space/apps/days-until/)|Home screen countdown widgets for Christmas, trips and birthdays. No ads, no account, works offline; free with optional Pro|100+ Downloads|2026|[Andrii Zhukovskyi](https://zhukovskyi.space/)|Bootstrapped|
+Destiny Matrix Chart [(App)](https://play.google.com/store/apps/details?id=com.matrixdestinychart.app)|Draws a Destiny Matrix chart with the 22 Major Arcana from a birth date. Free chart, no sign-up; optional paid written analysis|500+ Downloads||[Revoba](https://revoba.net)||
 
 
 ### Finance 
